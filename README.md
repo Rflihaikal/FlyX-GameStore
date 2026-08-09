@@ -26,7 +26,4 @@ A responsive game store landing page built with HTML and CSS.
 
 ## Live Demo
 
-[View Live Demo](## Preview
-
-![Flyxvie GameStore Preview](https://minervaa969.github.io/FlyX-GameStore/
-)
+[View Live Demo](https://minervaa969.github.io/FlyX-GameStore/)
